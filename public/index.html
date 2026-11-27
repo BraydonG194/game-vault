@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Game Vault - Games</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <nav id="nav"></nav>
+  <main>
+    <h1>Browse Games</h1>
+    <p id="message" class="message"></p>
+    <table>
+      <thead>
+        <tr><th>Title</th><th>Genre</th><th>Platform</th><th>Year</th><th>Available</th><th></th></tr>
+      </thead>
+      <tbody id="games"></tbody>
+    </table>
+    <div class="pager">
+      <button id="prev" class="secondary">Previous</button>
+      <span id="pageInfo"></span>
+      <button id="next" class="secondary">Next</button>
+    </div>
+  </main>
+  <script src="/js/common.js"></script>
+  <script src="/js/games.js"></script>
+</body>
+</html>
