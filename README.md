@@ -21,7 +21,15 @@ A game management web app for CSCI 5436. Users create accounts, log in, browse g
    cd game-vault
    npm install
    ```
-3. Create the database (in MySQL Workbench or the `mysql` command line):
+3. Create the database. Always run `schema.sql` first, then `seed.sql`. Use either option:
+
+   **Option A: phpMyAdmin (XAMPP/WAMP)**
+   1. Start Apache and MySQL in the XAMPP/WAMP control panel.
+   2. Open http://localhost/phpmyadmin.
+   3. Click the **Import** tab, choose `db/schema.sql`, and click **Import** (or **Go**). This creates the `game_vault` database and its tables.
+   4. Click **Import** again, choose `db/seed.sql`, and click **Import** (or **Go**) to load the sample data.
+
+   **Option B: MySQL Workbench or the `mysql` command line**
    ```bash
    mysql -u root -p < db/schema.sql
    mysql -u root -p < db/seed.sql
